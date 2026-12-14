@@ -258,7 +258,7 @@
     {
       "id": "chess-repertoire-trainer",
       "name": "Chess Repertoire Trainer",
-      "path": "chess_repertoir_trainer",
+      "path": "chess-repertoire-trainer",
       "description": "Angular + Fastify + persistent worker; optional Expo",
       "services": [
         {
